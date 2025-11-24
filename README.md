@@ -1,128 +1,109 @@
 # Metalworking Fabrication Shop Welding Certification
 
-A blockchain-based manufacturing compliance platform built on the Stacks blockchain using Clarity smart contracts. This system tracks welder qualifications, documents welding procedure specifications, ensures code compliance, coordinates testing, and maintains industry quality standards.
+A blockchain-based manufacturing compliance platform for tracking welder qualifications, documenting procedure specifications, and ensuring code compliance in metalworking and fabrication operations.
 
 ## Overview
 
-This decentralized platform provides comprehensive welder certification management and welding procedure documentation, ensuring manufacturing compliance with industry codes and standards. All qualification records and procedure specifications are stored immutably on-chain for auditing and regulatory compliance.
+This smart contract system provides a comprehensive solution for managing welder certifications, welding procedure specifications (WPS), and compliance documentation in fabrication shops. It enables shops to maintain verifiable records of welder qualifications, track certification expirations, document welding procedures, and ensure adherence to industry codes and standards.
 
 ## Features
 
-### Welder Certification Tracking
-- Register and manage welder certifications
-- Track certification expiry dates and renewal status
-- Monitor qualification types and processes
-- Maintain ASME, AWS, and other code certifications
-- Enforce qualification requirements
+### Welder Certification Management
+- **Certification Registration**: Record welder certifications with details including certification type, issuing body, and expiration dates
+- **Qualification Tracking**: Track multiple qualifications per welder (SMAW, GMAW, GTAW, FCAW, etc.)
+- **Expiration Monitoring**: Monitor certification status and upcoming expirations
+- **Renewal Processing**: Update certifications upon renewal with new expiration dates
 
-### Welding Procedure Documentation
-- Document Welding Procedure Specifications (WPS)
-- Record Procedure Qualification Records (PQR)
-- Track material specifications and joint configurations
-- Maintain welding parameters and techniques
-- Ensure code compliance documentation
+### Welding Procedure Specifications (WPS)
+- **Procedure Documentation**: Document welding procedures with process parameters, materials, and techniques
+- **Code Compliance**: Link procedures to specific welding codes (AWS, ASME, API, etc.)
+- **Qualification Records**: Maintain procedure qualification records (PQR) linked to WPS
+- **Version Control**: Track revisions and updates to welding procedures
 
-### Code Compliance Management
-- Verify adherence to welding codes (ASME, AWS, API)
-- Track code revisions and updates
-- Maintain compliance history
-- Document non-conformance reports
-- Support multi-code projects
+### Quality Assurance
+- **Testing Coordination**: Schedule and track welder qualification tests
+- **Compliance Verification**: Verify welder certifications match job requirements
+- **Audit Trail**: Maintain immutable records of all certifications and procedures
+- **Quality Standards**: Ensure all work meets specified industry standards
 
-### Testing Coordination
-- Schedule welder qualification tests
-- Record test results and outcomes
-- Track destructive and non-destructive testing
-- Maintain testing laboratory certifications
-- Document test procedures
+### Reporting and Analytics
+- **Certification Status**: View current certification status for all welders
+- **Expiration Alerts**: Identify certifications requiring renewal
+- **Compliance Reports**: Generate compliance documentation for inspections
+- **Workforce Qualifications**: Analyze shop capabilities and qualified workforce
 
-### Quality Standards Maintenance
-- Enforce manufacturing quality standards
-- Track quality metrics and KPIs
-- Document inspection results
-- Maintain quality assurance records
-- Support continuous improvement
+## Smart Contract Architecture
 
-## Smart Contracts
+The system consists of a core coordinator contract that manages:
+- Welder profiles and certification records
+- Welding procedure specifications and qualifications
+- Testing schedules and results
+- Compliance verification and reporting
+- Quality control documentation
 
-### welding-certification-coordinator
-The main contract coordinating all certification operations including:
-- Welder certification tracking
-- Welding procedure documentation
-- Code compliance verification
-- Testing coordination
-- Quality standards maintenance
+## Use Cases
 
-## Technical Architecture
+1. **Fabrication Shops**: Track all welder certifications and maintain compliance with industry codes
+2. **Quality Managers**: Verify welder qualifications match job specifications
+3. **Training Coordinators**: Schedule qualification tests and track certification renewals
+4. **Safety Inspectors**: Access verifiable certification records during audits
+5. **Project Managers**: Confirm workforce qualifications for specific welding codes
 
-### Built With
-- **Clarity Language**: Smart contract development
-- **Stacks Blockchain**: Layer-1 blockchain for Bitcoin
-- **Clarinet**: Development and testing framework
+## Benefits
 
-### Data Structures
-- Welder certification records
-- Welding procedure specifications
-- Code compliance logs
-- Testing results
-- Quality assurance records
+- **Regulatory Compliance**: Maintain verifiable records for code compliance and inspections
+- **Risk Mitigation**: Ensure only qualified welders perform critical work
+- **Quality Assurance**: Link certifications to specific procedures and codes
+- **Efficiency**: Streamline certification tracking and renewal processes
+- **Transparency**: Provide immutable audit trail of all qualifications
+- **Safety**: Verify proper training and qualifications for all welding work
+
+## Technical Requirements
+
+- Stacks blockchain for immutable record keeping
+- Clarity smart contracts for certification logic
+- Integration with quality management systems
+- Support for multiple welding codes and standards
+- Certification expiration monitoring and alerts
 
 ## Getting Started
 
 ### Prerequisites
-```bash
-# Install Clarinet
-curl -L https://github.com/hirosystems/clarinet/releases/download/v1.8.0/clarinet-linux-x64.tar.gz | tar xz
-```
+- Clarinet CLI installed
+- Node.js and npm
+- Basic understanding of Clarity and Stacks blockchain
 
 ### Installation
 ```bash
-# Clone the repository
-git clone https://github.com/yemiayans/Metalworking-fabrication-shop-welding-certification.git
+npm install
+```
 
-# Navigate to project directory
-cd Metalworking-fabrication-shop-welding-certification
-
-# Check contract syntax
-clarinet check
-
-# Run tests
+### Testing
+```bash
 clarinet test
 ```
 
-## Project Structure
-```
-Metalworking-fabrication-shop-welding-certification/
-├── contracts/
-│   └── welding-certification-coordinator.clar
-├── tests/
-│   └── welding-certification-coordinator.test.ts
-├── settings/
-│   ├── Devnet.toml
-│   ├── Testnet.toml
-│   └── Mainnet.toml
-├── Clarinet.toml
-└── README.md
+### Deployment
+```bash
+clarinet deploy
 ```
 
-## Use Cases
+## Industry Standards Supported
 
-1. **Fabrication Shops**: Manufacturing facility compliance
-2. **Construction Projects**: Structural welding verification
-3. **Pipeline Operations**: Oil and gas industry compliance
-4. **Nuclear Facilities**: High-security welding documentation
-5. **Shipbuilding**: Marine industry certifications
+- AWS D1.1 - Structural Welding Code (Steel)
+- AWS D1.2 - Structural Welding Code (Aluminum)
+- ASME Section IX - Welding and Brazing Qualifications
+- API 1104 - Welding of Pipelines and Related Facilities
+- AWS D1.6 - Structural Welding Code (Stainless Steel)
 
 ## License
 
-This project is licensed under the MIT License.
+MIT License
 
-## Contact
+## Contributing
 
-Project Repository: [https://github.com/yemiayans/Metalworking-fabrication-shop-welding-certification](https://github.com/yemiayans/Metalworking-fabrication-shop-welding-certification)
+Contributions are welcome! Please submit pull requests or open issues for enhancements and bug fixes.
 
-## Acknowledgments
+## Support
 
-- Stacks Foundation for blockchain infrastructure
-- Clarity language documentation
-- Welding industry standards organizations
+For questions or support, please open an issue in the repository.
